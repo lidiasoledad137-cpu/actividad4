@@ -1,0 +1,45 @@
+:root {
+    --purple-accent: #7c3aed;
+    --purple-hover: #6d28d9;
+}
+
+.text-purple {
+    color: #a78bfa !important;
+}
+
+.bg-purple {
+    background-color: var(--purple-accent) !important;
+    color: #ffffff;
+}
+
+.btn-purple {
+    background-color: var(--purple-accent);
+    color: #ffffff;
+    border: none;
+    transition: background-color 0.2s ease;
+}
+
+.btn-purple:hover {
+    background-color: var(--purple-hover);
+    color: #ffffff;
+}
+
+.carousel-img {
+    height: 450px;
+    object-fit: cover;
+    filter: brightness(0.8);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(124, 58, 237, 0.25);
+}
